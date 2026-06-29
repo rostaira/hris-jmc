@@ -1,4 +1,4 @@
-# Aplikasi Kepegawaian - PT JMC it cONSULTANT
+# Aplikasi Kepegawaian - PT JMC IT CONSULTANT
 
 Sistem Informasi Manajemen Kepegawaian berbasis PHP Native dengan Framework Yii2 untuk manajemen data pegawai, tunjangan, dan hak akses.
 
