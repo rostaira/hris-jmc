@@ -1,0 +1,8 @@
+.DS_Store
+dist/.DS_Store
+dist/libs/.DS_Store
+static/.DS_Store
+static/login/.DS_Store
+vendor
+
+/*.sublime*

@@ -1,0 +1,45 @@
+{
+  "require": {
+    "symfony/var-dumper": "@stable",
+    "anovsiradj/cutter": "@dev",
+    "npm-asset/jquery": "~3",
+    "npm-asset/bootstrap": "~5",
+    "npm-asset/bootstrap-icons": "~1",
+    "npm-asset/tabler--core": "1.0.0-beta24",
+    "npm-asset/fontsource--inter": "~5",
+    "npm-asset/datatables.net": "~2",
+    "npm-asset/datatables.net-bs5": "~2",
+    "npm-asset/swiper": "~12",
+    "npm-asset/apexcharts": "~5",
+    "npm-asset/jsvectormap": "~1",
+    "npm-asset/fslightbox": "~3",
+    "npm-asset/nouislider": "~15",
+    "npm-asset/litepicker": "~2",
+    "npm-asset/tom-select": "~2",
+    "npm-asset/codemirror": "~6",
+    "npm-asset/fullcalendar": "~6",
+    "npm-asset/sweetalert2": "~11",
+    "npm-asset/leaflet": "~1",
+    "npm-asset/leaflet.markercluster": "~1",
+    "npm-asset/esri-leaflet": "~3",
+    "npm-asset/esri-leaflet-geocoder": "~3",
+    "npm-asset/inter-ui": "~4",
+    "yidas/yii2-composer-bower-skip": "^2.0",
+    "phpseclib/mcrypt_compat": "^2.0",
+    "yiisoft/yii2": "^2.0"
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://asset-packagist.org",
+      "only": [
+        "npm-asset/*"
+      ]
+    }
+  ],
+  "config": {
+    "allow-plugins": {
+      "yiisoft/yii2-composer": true
+    }
+  }
+}
