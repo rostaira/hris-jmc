@@ -17,6 +17,13 @@ Sistem Informasi Manajemen Kepegawaian berbasis PHP Native dengan Framework Yii2
 
 ---
 
+## Username & Password 
+- superadmin (superadmin123)
+- manager_hrd (manager123)
+- admin_hrd (admin123)
+
+---
+
 ## Teknologi
 
 | Komponen | Teknologi |
